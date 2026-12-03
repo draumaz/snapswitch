@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Home Assistant at home is usually plain http (http://homeassistant.local:8123, a LAN or
+     Tailscale address), and its address is whatever the user types, so cleartext is allowed.
+     Only system-trusted certificates are accepted for https: self-signed ones are refused. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

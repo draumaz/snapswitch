@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Snapswitch</string>
+    <string name="tile_label">Snapswitch</string>
+    <string name="tile_desc">Open Snapswitch to point and snap</string>
+</resources>
